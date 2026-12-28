@@ -1,0 +1,37 @@
+Delivered-To: accountant@company-holdings.example
+Received: from mail-out.public-relay.example ([192.0.2.11])
+	by mx.company-holdings.example with ESMTP id bc82371a;
+	Fri, 31 Oct 2026 10:22:15 +0000
+Authentication-Results: mx.company-holdings.example;
+	spf=softfail (domain company-holdings.example does not designate 192.0.2.11 as permitted sender);
+	dkim=none;
+	dmarc=fail action=quarantine header.from=company-holdings.example
+From: "Example Executive, CEO" <executive@company-holdings.example>
+Return-Path: <exec-dispatch@offshore-mail-hub.example>
+Reply-To: ceo.executive.confidential@gmail.example
+To: accountant@company-holdings.example
+Subject: URGENT & CONFIDENTIAL: Vendor Acquisition Wire Transfer Request
+Date: Fri, 31 Oct 2026 10:22:00 +0000
+Message-ID: <RV-EXEC-20261031-102200@company-holdings.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello Finance Team,
+
+I am currently in an all-day executive board meeting and unable to take incoming calls.
+
+We are finalizing a time-sensitive acquisition settlement today. I need you to initiate a priority wire transfer of $84,500.00 immediately to our outside legal counsel's escrow account before the 2:00 PM cutoff window closes.
+
+Please review the revised invoice and bank routing details below:
+Bank: [training placeholder]
+Routing Number: [training placeholder]
+Swift Code: [training placeholder]
+Account Number: [training placeholder]
+
+Do not process this through regular accounts payable channels to maintain strict transaction confidentiality. Reply directly to this email as soon as the wire transfer confirmation receipt is processed so I can sign off during the executive recess.
+
+Best regards,
+
+Example Executive
+Chief Executive Officer
+Company Holdings International

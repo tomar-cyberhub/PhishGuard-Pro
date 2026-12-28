@@ -1,0 +1,26 @@
+From: Account Security Team <security@example.com>
+To: test-recipient@example.com
+Subject: URGENT: Your Account Will Be Suspended!
+Date: Sun, 1 Nov 2026 08:00:00 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear User,
+
+We have detected unusual activity on your account. For your security, your account access may be suspended within 24 hours.
+
+To avoid interruption of your services, please verify your account information immediately using the link below:
+
+Verify Your Account: http://secure-account-verify.example/login
+
+Failure to complete verification within the specified time may result in temporary account suspension.
+
+Please do not ignore this important security notification.
+
+Regards,
+Account Security Team
+Customer Support Department
+
+---
+TRAINING SAMPLE: This is a fictional phishing-analysis test email.
+The .example domain is reserved for examples and is not a real login service.

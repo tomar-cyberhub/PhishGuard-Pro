@@ -1,0 +1,31 @@
+Delivered-To: staff@acme-systems.example
+Received: from unassigned-vps.nodes.example ([192.0.2.13])
+	by mx.acme-systems.example with ESMTP id mfa88921;
+	Fri, 31 Oct 2026 12:30:10 +0000
+Authentication-Results: mx.acme-systems.example;
+	spf=neutral;
+	dkim=none;
+	dmarc=none
+From: "IT Helpdesk & Duo Support" <admin-notify@acme-support-desk.example>
+Return-Path: <nobody@unassigned-vps.nodes.example>
+Reply-To: support@acme-support-desk.example
+To: staff@acme-systems.example
+Subject: URGENT: Re-authenticate your Duo MFA Token within 24 hours
+Date: Fri, 31 Oct 2026 12:30:00 +0000
+Message-ID: <MFA-RESET-20261031-123000@acme-support-desk.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<!DOCTYPE html>
+<html>
+<body style="font-family: sans-serif; padding: 20px;">
+  <div style="max-width: 550px; border-left: 4px solid #ff9800; padding: 15px; background: #fff8e1;">
+    <h3>IT Security Notice: Multifactor Authentication Push Desynchronized</h3>
+    <p>Dear User,</p>
+    <p>Our automated identity management system detected an out-of-sync Duo Push authenticator for your Active Directory account. Your access privileges will be revoked within 24 hours unless you re-authenticate.</p>
+    <p>Please log in immediately to synchronize your hardware key:</p>
+    <p><a href="http://192.0.2.13/owa/auth/duo-verify.php">Synchronize Duo MFA Token Now</a></p>
+    <p>Help Desk Ticket ID: #INC-89210-SEC</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <!-- Shield Outer -->
+  <path d="M50 8 L85 22 V50 C85 70 70 88 50 94 C30 88 15 70 15 50 V22 Z" 
+        fill="url(#shieldGrad)" stroke="#38bdf8" stroke-width="2.5" />
+  <!-- Shield Inner Overlay -->
+  <path d="M50 14 L79 26 V48 C79 66 67 81 50 86 C33 81 21 66 21 48 V26 Z" 
+        fill="#070b14" opacity="0.85" />
+  <!-- Radar Crosshairs -->
+  <circle cx="50" cy="50" r="22" stroke="url(#glowGrad)" stroke-width="1.5" stroke-dasharray="3 3" />
+  <circle cx="50" cy="50" r="12" stroke="#38bdf8" stroke-width="1.5" />
+  <circle cx="50" cy="50" r="4" fill="#38bdf8" />
+  <line x1="50" y1="20" x2="50" y2="80" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.4" />
+  <line x1="20" y1="50" x2="80" y2="50" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.4" />
+</svg>

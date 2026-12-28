@@ -1,0 +1,38 @@
+# Java build output
+/bin/
+*.class
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local runtime output
+*.log
+hs_err_pid*.log
+
+# Unrelated local application data and private analysis inputs/outputs
+/Microsoft/
+/samples/*.txt
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.eml
+# Only these reviewed training messages are included.
+!/sample_phishing_test_email.eml
+!/samples/01_microsoft_365_credential_harvest.eml
+!/samples/02_executive_bec_wire_fraud.eml
+!/samples/03_docusign_macro_malware.eml
+!/samples/04_it_mfa_reset_urgent.eml
+!/samples/05_crypto_wallet_homograph.eml
+!/samples/06_legitimate_newsletter_clean.eml
+*.msg
+*.mbox
+IOC_JSON_*.json
+IOCs_*.csv
+SOC_Report_*.html

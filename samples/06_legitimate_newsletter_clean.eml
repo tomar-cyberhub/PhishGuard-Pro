@@ -1,0 +1,30 @@
+Delivered-To: subscriber@gmail.example
+Received: from mail-ed1-f67.google.example ([192.0.2.15])
+	by mx.google.example with ESMTPS id j82si9810plm.demo;
+	Fri, 31 Oct 2026 08:00:00 -0700
+Authentication-Results: mx.google.example;
+	spf=pass (google.example: domain of dispatch@github.example designates 192.0.2.15 as permitted sender);
+	dkim=pass header.i=@github.example header.s=s20210906 header.b=X9bK8;
+	dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=github.example
+From: "GitHub" <dispatch@github.example>
+Return-Path: <dispatch@github.example>
+To: subscriber@gmail.example
+Subject: [GitHub] Release v2.5.0 is now available
+Date: Fri, 31 Oct 2026 08:00:00 -0700
+Message-ID: <github/release/notif-20261031@github.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<!DOCTYPE html>
+<html>
+<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: #24292f;">
+  <div style="max-width: 600px; margin: 0 auto; padding: 20px;">
+    <h2>Release v2.5.0 Published</h2>
+    <p>Hi developer,</p>
+    <p>A new release of your subscribed repository has been published with bug fixes, performance improvements, and documentation updates.</p>
+    <p><a href="https://github.example/example/project/releases/tag/v2.5.0">View Release Notes on GitHub</a></p>
+    <hr style="border: 0; border-top: 1px solid #d0d7de; margin: 24px 0;" />
+    <p style="font-size: 12px; color: #57606a;">You are receiving this email because you subscribed to repository notifications. <a href="https://github.example/settings/notifications">Manage notification preferences</a>.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+filename,label
+01_microsoft_365_credential_harvest.eml,phishing
+02_executive_bec_wire_fraud.eml,phishing
+03_docusign_macro_malware.eml,phishing
+04_it_mfa_reset_urgent.eml,phishing
+05_crypto_wallet_homograph.eml,phishing
+06_legitimate_newsletter_clean.eml,benign
